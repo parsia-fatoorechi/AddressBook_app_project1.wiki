@@ -1,4 +1,4 @@
 Welcome to the AddressBook_app_project1 wiki!
 This is an Address Book console application. see Javadocs for more details on methods and classes.
 
-Javadoc: file:///Users/parsiafatoorechi/Desktop/java%20workshop/AddressBook_app/AddressBookApplication/package-summary.html
+Javadoc: sftp://csweb01.csueastbay.edu/home/ad.csueastbay.edu/be8969/public_html/PF_package-summary.html
